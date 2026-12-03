@@ -52,26 +52,23 @@ def p2(filename):
 	for c in input:
 		seen[map[c]] = True
 
-	first = 0
-	while not seen[first] and first < 6:
-		first += 1
 	last = 5
-	while not seen[last] and last > first:
+	while not seen[last] and last > 0:
 		last -= 1
 
-	return 6 * len(input) - last + first
+	return 6 * len(input) - last
 
 
 if __name__ == "__main__":
 	start = time()
 	result = p1("input.txt")
 	end = time()
-	print(f"Part 1, Result: {result}, Time: {end - start}")
+	print(f"Part 1, Result: {result}, Time: {(end - start) * 1000}ms")
 	start = time()
 	result = p2("input.txt")
 	end = time()
-	print(f"Part 2, Result: {result}, Time: {end - start}")
+	print(f"Part 2, Result: {result}, Time: {(end - start) * 1000}ms")
 	start = time()
 	result = p2_original("input.txt")
 	end = time()
-	print(f"Part 2, Result: {result}, Time: {end - start}")
+	print(f"Part 2 Original, Result: {result}, Time: {(end - start) * 1000}ms")
