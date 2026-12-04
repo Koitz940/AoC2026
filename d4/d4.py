@@ -12,10 +12,8 @@ def do1(line):
 				if (c == '?'):
 					continue
 				index = i % l
-				if code[index] == 0:
+				if code[index] == 0 or code[index] == c:
 					code[index] = c
-					continue
-				elif code[index] == c:
 					continue
 				worked = False
 				break
