@@ -21,4 +21,4 @@ I wasted 2h on part 2, at first I read that if a number overflows I do %10000 in
 I leave getting the exact solution on part2 for another time, current thing just gives a list (very small, size 2 for my input) of possible options, I just checked them and one of the 2 was the correct one
 
 ## Day 7
-I wish I were good enough to do part 2 without Z3, you should be able to with some gaussian reduction, ig I can try
+I feel so smart having done it without Z3, part 2
