@@ -22,3 +22,6 @@ I leave getting the exact solution on part2 for another time, current thing just
 
 ## Day 7
 I feel so smart having done it without Z3, part 2
+
+## Day 8
+Eric is really enjoying math this year, not like I complain, I like math, but, like, maybe this is a bit too much. (It is also possible that this problem took me more time than it should have for no reason and I'm mad about it)
