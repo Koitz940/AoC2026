@@ -248,8 +248,6 @@ def p2noz3(filename):
 	for row in range(nrow):
 		if A[row][variables["X"]] != 0:
 			return f"{int(b1[row]/A[row][variables["X"]])},{int(b2[row]/A[row][variables["X"]])}"
-	
-
 
 
 if __name__ == "__main__":
