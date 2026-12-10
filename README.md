@@ -28,3 +28,6 @@ Eric is really enjoying math this year, not like I complain, I like math, but, l
 
 ## Day 9
 For the love of god, part 2 took me genuenly from 8am until 1am, sure I wasn't on the computer the whole time, I go to uni, I have to eat, shower, stuff, but I was thinking about the problem the entire time, at least I had half my head on it at all times. I popped off when I got, at 1 am, I couldn't hold it, I think if t weren't 1am would have come for noise complaints out of how hard I would have shouted. Anyway, I got to learn about DSUs, a data structure that does something that I feel like I want to do a lot, but never knew how, very happy with that, and well, OMEGA proud of the solution, may not be the best, but hey, 52ms on my machine for my input, not that bad
+
+## Day 10
+It turns out that learning A* wasn't that bad, 1.4s for part 2 isn't precisely great, but I was expecting much worse and I don't think it's that bad for a first time using A*
