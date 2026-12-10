@@ -2,6 +2,13 @@ import heapq
 directions = tuple(((0, 1), (1, 0), (-1, 0), (0, -1)))
 
 class Maze:
+	n: int
+	m: int
+	starts: tuple[tuple[int]]
+	robots: int
+	distances: list[list[int]]
+	maze: list[list[str]] #char, not string, but, yeah, I know list[str] is the same thing but this is what I did first
+
 	def __init__(self, maze):
 		self.maze = maze
 		self.n = len(maze) - 1
@@ -75,6 +82,7 @@ class Maze:
 		starts = tuple(self.starts)
 		states = [(max(self.distances[start[0]][start[1]] for start in starts), starts)]
 		g = {starts: 0}
+		a_lot = 99999999999999999999999999
 
 		while states:
 			_, curs = heapq.heappop(states)
@@ -84,12 +92,12 @@ class Maze:
 			for dx, dy in directions:
 				nxts = tuple((dx + cx, dy + cy) if self[dx + cx][dy + cy] != "#" else (cx, cy) for cx, cy in curs)
 				potential_g = g[curs] + 1
-				if potential_g < g.get(nxts, 99999999999999999999999999):
+				if potential_g < g.get(nxts, a_lot):
 					g[nxts] = potential_g
 					heapq.heappush(states, (potential_g + max(self.distances[nx][ny] for nx, ny in nxts), nxts))
 
 		print("failed")
-		return 99999999999999999999999999
+		return a_lot
 
 
 def parsing(filename):
