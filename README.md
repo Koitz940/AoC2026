@@ -25,3 +25,6 @@ I feel so smart having done it without Z3, part 2
 
 ## Day 8
 Eric is really enjoying math this year, not like I complain, I like math, but, like, maybe this is a bit too much. (It is also possible that this problem took me more time than it should have for no reason and I'm mad about it)
+
+## Day 9
+For the love of god, part 2 took me genuenly from 8am until 1am, sure I wasn't on the computer the whole time, I go to uni, I have to eat, shower, stuff, but I was thinking about the problem the entire time, at least I had half my head on it at all times. I popped off when I got, at 1 am, I couldn't hold it, I think if t weren't 1am would have come for noise complaints out of how hard I would have shouted. Anyway, I got to learn about DSUs, a data structure that does something that I feel like I want to do a lot, but never knew how, very happy with that, and well, OMEGA proud of the solution, may not be the best, but hey, 52ms on my machine for my input, not that bad
