@@ -31,3 +31,6 @@ For the love of god, part 2 took me genuenly from 8am until 1am, sure I wasn't o
 
 ## Day 10
 It turns out that learning A* wasn't that bad, 1.4s for part 2 isn't precisely great, but I was expecting much worse and I don't think it's that bad for a first time using A*
+
+## Day 11
+I don't feel good about this one, I had to end up looking how other people did it and try to replicate it myself, I did not quite understand how people did it going backwards, as much as it was my first idea, I don't know how they managed the branching chaos, I saw one person doing forwards and the branching chaos control just made sense
