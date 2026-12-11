@@ -66,10 +66,12 @@ def inverse_image(ops, target):
 				answ = solve(i + 1, *add(ops[i], mn, mx))
 
 			case 1:
-				answ = solve(i + 1, *add(ops[i], max(mn, k + 1), mx)) + solve(i + 1, mn, min(k, mx))
+				mn1, mx1 = add(ops[i], max(mn, k + 1), mx)
+				answ = solve(i + 1, mn1, mx1) + solve(i + 1, mn, min(k, mx))
 
 			case -1:
-				answ = solve(i + 1, *add(ops[i], mn, min(k - 1, mx))) + solve(i + 1, max(mn, k), mx)
+				mn1, mx1 = add(ops[i], mn, min(k - 1, mx))
+				answ = solve(i + 1, mn1, mx1) + solve(i + 1, max(mn, k), mx)
 
 		cache[(i, mn, mx)] = answ
 		return answ
