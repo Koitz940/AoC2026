@@ -79,7 +79,6 @@ def inverse_image(ops, target):
 	return solve(0, -INF, INF)
 	
 
-
 def p2(filename):
 	ops = parsing(filename)
 
@@ -94,29 +93,3 @@ if __name__ == "__main__":
 	result = p2("input.txt")
 	end = time()
 	print(f"Part 2, Result: {result}, Time: {(end - start) * 1000}ms")
-
-""" for op in ops[::-1]:
-	nxt = []
-	if not op[2]:
-		for i in range(len(valid)):
-			nxt.append((valid[i] - op[1]) * op[0])
-		valid = nxt
-		continue
-	for i in range(len(valid)):
-		match op[2]:
-			case 1:
-				if not valid[i] > op[3]:
-					nxt.append(valid[i])
-			case -1:
-				if not valid[i] < op[3]:
-					nxt.append(valid[i])
-
-		pos = (valid[i] - op[1]) * op[0]
-		match op[2]:
-			case 1:
-				if pos > op[3]:
-					nxt.append(pos)
-			case -1:
-				if pos < op[3]:
-					nxt.append(pos)
-	valid = nxt """
